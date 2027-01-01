@@ -25,10 +25,10 @@ Working Papers
 <ul>
   <li>
     <strong>Observability and Limits of Competition</strong>
-    <a href="https://drive.google.com/file/d/1xhTYP_baMKlOCYUe6m1HzszlixpyxJBq/view?usp=sharing"
+    <a href="https://drive.google.com/file/d/1ORcd6fgqs2W3_NoFyC1RSY4E9JVqpxT6/view?usp=sharing"
        target="_blank" rel="noopener noreferrer">[PDF]</a>
     <br>
-    November 2026
+    December 2026
   </li>
 
   <li>
